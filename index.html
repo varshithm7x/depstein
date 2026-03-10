@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depstein</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Invisible scroll driver -->
+    <div class="scroll-driver"></div>
+
+    <!-- Fixed viewport -->
+    <div class="viewport">
+
+        <!-- BLACK BOX: hero → navbar -->
+        <div class="hero-box">
+            <nav class="navbar">
+                <div class="logo">DEPSTEIN</div>
+                <div class="nav-links">
+                    <a href="#">Features</a>
+                    <a href="#">Github</a>
+                    <a href="#">Docs ↗</a>
+                </div>
+            </nav>
+            <!-- White dome -->
+            <div class="dome"></div>
+        </div>
+
+        <!-- The heading — starts centered in dome, animates to the left -->
+        <div class="text-block">
+            
+            <h1 class="heading">AUDIT YOUR DEPS<br>SCORE THEM ALL</h1>
+        </div>
+
+        <!-- Cards — start in a row below the hero, animate to right column -->
+        <div class="cards">
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
